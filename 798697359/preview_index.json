@@ -1,7 +1,7 @@
 {
   "qq_number": "3559157110",
   "group_number": "798697359",
-  "updated_at": "2026-12-11T12:28:03+00:00",
+  "updated_at": "2026-12-11T12:29:11+00:00",
   "skins": [
     {
       "name": "%토끼 언니°",
@@ -16,6 +16,13 @@
       "thumb": "토끼언니闷.bdi_py_26_light_thumb.png",
       "full": "토끼언니闷.bdi_py_26_light_thumb.png",
       "file_id": "b491a6dc6121f5665afcc7406b62afa0"
+    },
+    {
+      "name": "%토끼 언니°",
+      "file": "토끼언니脆.bdi",
+      "thumb": "토끼언니脆.bdi_py_26_light_thumb.png",
+      "full": "토끼언니脆.bdi_py_26_light_thumb.png",
+      "file_id": "eb9656b8385673c8df223dd2f40bfcdf"
     }
   ]
 }
